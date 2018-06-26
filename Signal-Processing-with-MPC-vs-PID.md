@@ -1,5 +1,25 @@
 Hello! This is the place where we will be documenting the features of the two signal processing algorithms we are considering. These algorithms are the PID (Proportional/Integral/Derivative) model and the MPC (Model Predictive Control) model.
 
+
+***
+
+
 A useful paper on the topic is [Melias-Argeitis et al. (2016)](https://www.nature.com/articles/ncomms12546).
+
+**Nonlinear MPC:**
+
+"NMPC applications have in the past been mostly used in the process and chemical industries with comparatively slow sampling rates"
+
+https://ieeexplore.ieee.org/document/7526060/ "Sparse preconditioning for model predictive control"
+
+Preconditioning is where you apply some "preconditioner" (ie. a certain linear transform) to the model in order to make it more suitable for your control algorithm to work with.
+- Reduces condition number -> how sensitive the controller is to a perturbation
+
+**Implementation:**
+
+https://www.mathworks.com/help/mpc/ug/choosing-sample-time-and-horizons.html
+- this website contains info on how to set up an MPC system
+
+***
 
 Currently, Michael is working on this document
