@@ -27,6 +27,8 @@ Heres how wikipedia defines the cost function for our model:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=J=\sum&space;_{i=1}^{N}w_{x_{i}}(r_{i}-x_{i})^{2}&plus;\sum&space;_{i=1}^{N}w_{u_{i}}{\Delta&space;u_{i}}^{2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?J=\sum&space;_{i=1}^{N}w_{x_{i}}(r_{i}-x_{i})^{2}&plus;\sum&space;_{i=1}^{N}w_{u_{i}}{\Delta&space;u_{i}}^{2}" title="J=\sum _{i=1}^{N}w_{x_{i}}(r_{i}-x_{i})^{2}+\sum _{i=1}^{N}w_{u_{i}}{\Delta u_{i}}^{2}" /></a>
 
+A goal is to figure out what on earth this means
+
 **Implementation:**
 
 https://www.mathworks.com/help/mpc/ug/choosing-sample-time-and-horizons.html
