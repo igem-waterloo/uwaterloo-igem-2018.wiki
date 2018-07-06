@@ -2,6 +2,8 @@ Welcome to the 2018 github documentation for IGEM UWaterloo! This is where we wi
 
 
 ***
+**Signals**
+
 Decisions (As of July 5th):
 
 We have decided to research MPC rather than PID control systems for potential use in our system.  PID is still a good backup in case MPC is too complicated
