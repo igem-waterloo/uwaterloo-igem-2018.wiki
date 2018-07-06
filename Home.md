@@ -1,4 +1,4 @@
-Welcome to the 2018 github documentation for IGEM UWaterloo! This is where we will document research for the math&modelling team before moving it to the igem wiki
+Welcome to the 2018 github documentation for IGEM UWaterloo! This is where we will document research for the Math and Modelling team before moving it to the igem official wiki
 
 
 ***
