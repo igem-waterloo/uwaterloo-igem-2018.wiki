@@ -8,7 +8,7 @@ Decisions (As of July 5th):
 
 We have decided to research MPC rather than PID control systems for potential use in our system.  PID is still a good backup in case MPC is too complicated
 
-We will keep the signal frequency constant and change the duty cycle (ie. PWM)
+We will keep the signal frequency constant and change the duty cycle (ie. PWM) - The period can be pretty short (0.1 minutes or so)
 
 We know that there is a lag between signal and response but we are investigating the range of the lag
 
