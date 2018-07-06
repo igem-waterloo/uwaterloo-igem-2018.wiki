@@ -15,6 +15,10 @@ https://ieeexplore.ieee.org/document/7526060/ "Sparse preconditioning for model 
 Preconditioning is where you apply some "preconditioner" (ie. a certain linear transform) to the model in order to make it more suitable for your control algorithm to work with.
 - Reduces condition number -> how sensitive the controller is to a perturbation
 
+Predictive horizon: Quantity for matching control system with the in-out lag. Here is a paper on estimating it:
+
+https://www.sciencedirect.com/science/article/pii/S1474667016314550
+
 **Implementation:**
 
 https://www.mathworks.com/help/mpc/ug/choosing-sample-time-and-horizons.html
