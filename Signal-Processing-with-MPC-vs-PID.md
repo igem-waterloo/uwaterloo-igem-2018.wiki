@@ -19,6 +19,10 @@ Predictive horizon: Quantity for matching control system with the in-out lag. He
 
 https://www.sciencedirect.com/science/article/pii/S1474667016314550
 
+Heres a youtube video on MPC
+
+https://www.youtube.com/watch?v=gMOcBSmjdkQ
+
 **Implementation:**
 
 https://www.mathworks.com/help/mpc/ug/choosing-sample-time-and-horizons.html
