@@ -7,6 +7,7 @@ Hello! This is the place where we will be documenting the features of the two si
 A useful paper on the topic is [Melias-Argeitis et al. (2016)](https://www.nature.com/articles/ncomms12546).
 
 **Nonlinear MPC:**
+http://folk.ntnu.no/torarnj/nonlinear.pdf
 
 "NMPC applications have in the past been mostly used in the process and chemical industries with comparatively slow sampling rates"
 
