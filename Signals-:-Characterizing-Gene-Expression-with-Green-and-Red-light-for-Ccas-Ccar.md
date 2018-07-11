@@ -9,3 +9,4 @@ To control gene expression dynamics with light signals, an instrument called Lig
 (Hill coefficient n = 2.8 ± 0.4; values are ± the standard error of the fit) containing an additional linear term.
 * Measurements also revealed that red light competitively inhibits activation by green light 
 ![](https://www.nature.com/articles/nmeth.2884/figures/2)
+[Mean Fluorescence with green and red light ](![](https://www.nature.com/articles/nmeth.2884/figures/2))
