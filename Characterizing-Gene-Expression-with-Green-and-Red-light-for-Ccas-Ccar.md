@@ -1,7 +1,10 @@
-The Ccas-Ccar system is green light activated and red light deactivated system.
+The Ccas-Ccar system is green light activated and red light deactivated.
 
-####Light Tube Array Design and Gene Expression
+### Light Tube Array and Gene Expression
 To control gene expression dynamics with light signals, an instrument called Light Tube Array (LTA) is used. The LTA contains independently programmable blue, green, red and far-red LEDSs that deliver calibrated intensities of each wavelength to each of 64 standard test tubes. 
 
-Experiments revealed that expression from CcaS-CcaR increases with green light intensity up to the LTA maximum of 4.03 W/m2  with a response that is fit well by a Hill function (Hill coefficient n = 2.8 ± 0.4; values are ± the standard error of the fit) containing an additional linear term.
-Measurements also revealed that red light competitively inhibits activation by green light 
+***
+
+* Experiments revealed that _expression from CcaS-CcaR increases with green light intensity up to the LTA maximum of 4.03 W/m2_  with a response that is fit well by a Hill function 
+(Hill coefficient n = 2.8 ± 0.4; values are ± the standard error of the fit) containing an additional linear term.
+* Measurements also revealed that red light competitively inhibits activation by green light 
