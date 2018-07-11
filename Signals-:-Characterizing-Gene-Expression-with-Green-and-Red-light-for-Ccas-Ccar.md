@@ -8,3 +8,4 @@ To control gene expression dynamics with light signals, an instrument called Lig
 * Experiments revealed that _expression from CcaS-CcaR increases with green light intensity up to the LTA maximum of 4.03 W/m2_  with a response that is fit well by a Hill function 
 (Hill coefficient n = 2.8 ± 0.4; values are ± the standard error of the fit) containing an additional linear term.
 * Measurements also revealed that red light competitively inhibits activation by green light 
+![](https://www.nature.com/articles/nmeth.2884/figures/2)
