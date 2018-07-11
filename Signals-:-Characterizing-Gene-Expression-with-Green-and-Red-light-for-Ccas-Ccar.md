@@ -10,3 +10,11 @@ To control gene expression dynamics with light signals, an instrument called Lig
 * Measurements also revealed that red light competitively inhibits activation by green light 
 ![](https://www.nature.com/articles/nmeth.2884/figures/2)
 [Mean Fluorescence with green and red light ](![](https://www.nature.com/articles/nmeth.2884/figures/2))
+
+```html
+<html>
+<body>
+ <iframe width="900" height="800" frameborder="0" scrolling="no" src="//plot.ly/~Shreya_ubilab/31.embed"></iframe>
+</body>
+</html>
+```
