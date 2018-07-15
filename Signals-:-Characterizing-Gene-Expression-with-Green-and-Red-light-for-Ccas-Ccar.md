@@ -11,10 +11,33 @@ To control gene expression dynamics with light signals, an instrument called Lig
 ![](https://www.nature.com/articles/nmeth.2884/figures/2)
 [Mean Fluorescence with green and red light ](![](https://www.nature.com/articles/nmeth.2884/figures/2))
 
-```html
-<html>
-<body>
- <iframe width="900" height="800" frameborder="0" scrolling="no" src="//plot.ly/~Shreya_ubilab/31.embed"></iframe>
-</body>
-</html>
-```
+
+
+Steady state protien expression from the CcaS-CcaR system was ploted with an increasing intensity of input light (Green)
+Red light was held at a constant of 1.05 W/m^2 for all experiments. 
+
+[Data](https://docs.google.com/spreadsheets/d/1NhgtMNKUeMbzN7ILa1YAytrTuxAQrahoprZ5604VytU/edit#gid=1185162462)
+
+
+
+![](https://github.com/ShreyaPrasad31/For_igem_curve_fitting/blob/master/g1.PNG)
+
+To capture the trend of the data and assign a single function across the entire range, curve fitting was performed. 
+A negative exponential curve fits the data well with the following attributes and values:
+
+Exponential Function:  a + b^exp(c^x)
+
+*  R^2 = 0.96
+R^2 is a statistic that will give some information about the goodness of fit of a model.
+In regression, the R^2 coefficient of determination is a statistical measure of how well the regression predictions approximate the real data points. An R^2 of 1 indicates that the regression predictions perfectly fit the data.
+
+*  Mean Squared Error = 3.8
+The mean squared error (MSE) or mean squared deviation (MSD) of an estimator measures the average of the squares of the errors—that is, the average squared difference between the estimated values and what is estimated.
+The smaller the MSE, the better it is. 
+* Fit Parameters: 
+ a:  76.6
+ b: -71.2
+ c: -0.005
+
+![](https://github.com/ShreyaPrasad31/For_igem_curve_fitting/blob/master/g2.PNG)
+
