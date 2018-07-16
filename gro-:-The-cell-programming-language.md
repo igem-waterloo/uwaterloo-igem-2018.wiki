@@ -1,8 +1,12 @@
-gro is a language for programming, modeling, specifying and simulating the behavior of cells in growing microcolonies of microorganisms.
 
-The gro framework is intended to be used in synthetic biology to prototype distributed, multicell behaviors and check that, logically, the local interaction rules you specify produce the desired global result. The language allows behaviors to be specified at whatever level of abstraction makes sense: from high level code, to low level biomolecular interations.
+The gro framework is intended to be used in synthetic biology to prototype distributed, multicell behaviors and check that, logically, the local interaction rules you specify produce the desired global result. 
+
+The language allows behaviors to be specified at whatever level of abstraction makes sense: from high level code, to low level biomolecular interations.
 
 Simulations can be run on programs written in the gro language (similar to C) on the gro GUI.
+
+***
+
 
 ## Features
 
@@ -24,6 +28,8 @@ Suppose you start with a single cell with 1000 copies of GFP in it and also assu
 If you are interested in directed evolution and you have a model of how your system will evolve, you can code it up in gro. 
 
 
+***
+
 ### Useful Functions
 
 * To instantiate a new simulated E. coli cell, you use the ecoli function. 
@@ -32,8 +38,28 @@ If you are interested in directed evolution and you have a model of how your sys
 
 GFP expression values for each iteration in the simulation can be exported as csv
 
-Other syntax/expressions are similar to C
 
+***
+
+
+### Pros/Cons for our project: 
+
+👍 
+* Initiate two e-coli populations at once
+* Control simulated time step, size at which cell division occurs, cell death, maximum cells in the co-culture etc for each population separately.
+* Record gfp expression values for each cell (based on our program) 
+* Export the expression values to csv
+* Control dilution and degradation rates
+
+
+👎 
+* gro does not have a built-in function for response to external signals (light). We will have to write our own module 
+* We may have problems programming metE/methionie levels since gro does facilitate intracellular functions 
+
+
+Other syntax/expressions are similar to C
 
 For Details : [http://depts.washington.edu/soslab/gro/docview.html#](gro)
 
+
+***
