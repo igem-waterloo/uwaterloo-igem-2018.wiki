@@ -12,8 +12,10 @@ To control gene expression dynamics with light signals, an instrument called Lig
 [Mean Fluorescence with green and red light ](![](https://www.nature.com/articles/nmeth.2884/figures/2))
 
 
+### Green Light 
 
-Steady state protien expression from the CcaS-CcaR system was ploted with an increasing intensity of input light (Green)
+Steady state protien expression from the CcaS-CcaR system was ploted with an increasing intensity of input light Green
+
 Red light was held at a constant of 1.05 W/m^2 for all experiments. 
 
 [Data](https://docs.google.com/spreadsheets/d/1NhgtMNKUeMbzN7ILa1YAytrTuxAQrahoprZ5604VytU/edit#gid=1185162462)
@@ -47,6 +49,7 @@ The smaller the MSE, the better it is.
 ![](https://github.com/ShreyaPrasad31/For_igem_curve_fitting/blob/master/g2.PNG)
 
 
+### Red Light 
 
 The same analysis was done with red-light intensity (_Currently data is not available for CcaS-CcaR, expression values for Cph8-OmpR were used_) 
 
