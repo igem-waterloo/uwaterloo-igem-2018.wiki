@@ -14,7 +14,6 @@ MetE is a large and slow enzyme, whose production consumes ∼8% of the total pr
 It has been experimentally verified that both increase and deacrease of MetE production leads to slower growth. Therefore, the expression of the key enzyme MetE is accurately tuned to allow for the highest possible growth rate. 
 The cost of expressing MetE is the main determinant factor for slower growth _when Methionine (Met) is limiting._ 
 
-To understand why cells produce the measure level of MetE when it is limiting methionine and protien synthesis, the growth rate is modeled as a function of the amount of MetE synthesized. The model takes into account the cost and benefit of MetE seperately. 
 
 ### Model to predict optimal level of MetE and growth rate
 
