@@ -28,16 +28,37 @@ A negative exponential curve fits the data well with the following attributes an
 Exponential Function:  a + b^exp(c^x)
 
 *  R^2 = 0.96
+
 R^2 is a statistic that will give some information about the goodness of fit of a model.
 In regression, the R^2 coefficient of determination is a statistical measure of how well the regression predictions approximate the real data points. An R^2 of 1 indicates that the regression predictions perfectly fit the data.
 
 *  Mean Squared Error = 3.8
+
+
+
 The mean squared error (MSE) or mean squared deviation (MSD) of an estimator measures the average of the squares of the errors—that is, the average squared difference between the estimated values and what is estimated.
 The smaller the MSE, the better it is. 
+
 * Fit Parameters: 
- a:  76.6
- b: -71.2
- c: -0.005
+ 1. a :  76.6
+ 2. b : -71.2
+ 3. c : -0.005
 
 ![](https://github.com/ShreyaPrasad31/For_igem_curve_fitting/blob/master/g2.PNG)
 
+
+
+The same analysis was done with red-light intensity (_Currently data is not available for CcaS-CcaR, expression values for Cph8-OmpR were used_) 
+
+Exponential Function:  a + b^exp(c^x)
+
+*  R^2 = 0.96
+
+*  Mean Squared Error = 5.2
+
+* Fit Parameters: 
+ 1. a :  23.98
+ 2. b :  94.1
+ 3. c : -0.007
+
+![](https://github.com/ShreyaPrasad31/For_igem_curve_fitting/blob/master/r1.PNG)
