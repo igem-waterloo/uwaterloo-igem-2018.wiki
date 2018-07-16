@@ -65,3 +65,6 @@ Exponential Function:  a + b^exp(c^x)
  3. c : -0.007
 
 ![](https://github.com/ShreyaPrasad31/For_igem_curve_fitting/blob/master/r1.PNG)
+
+
+_Reference Paper:_ https://www.nature.com/articles/nmeth.2884
