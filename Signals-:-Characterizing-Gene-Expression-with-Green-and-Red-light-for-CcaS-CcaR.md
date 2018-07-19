@@ -68,10 +68,10 @@ Exponential Function:  a + b^exp(c^x)
 
 <div>
 <a href="https://plot.ly/~Shreya_ubilab/48/?share_key=bJygWCjkTMGNiYnmAdwnP4" target="_blank" title="Plot 48" style="display: block; text-align: center;"><img src="https://plot.ly/~Shreya_ubilab/48.png?share_key=bJygWCjkTMGNiYnmAdwnP4" alt="Plot 48" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a>
-<pre><code>
+
     <script data-plotly="Shreya_ubilab:48" sharekey-plotly="bJygWCjkTMGNiYnmAdwnP4" src="https://plot.ly/embed.js" async> 
     </script>
-</code></pre>
+
 </div>
 
  
