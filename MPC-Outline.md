@@ -20,4 +20,8 @@ There are a couple of objects we will have:
 
 https://www.youtube.com/watch?v=DFqOf5wbQtc This video goes over it pretty well.
 
-There is another video on the python implementation of MPC here: https://www.youtube.com/watch?v=Gh8R4PVg1Zc. They use the following library: http://gekko.readthedocs.io/en/latest/
+There is another video on the python implementation of MPC here: https://www.youtube.com/watch?v=Gh8R4PVg1Zc. They use the following library: http://gekko.readthedocs.io/en/latest/.
+
+Some important libraries we need are:
+
+Gekko (Predictive control library), numpy, and matplotlib
