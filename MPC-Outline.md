@@ -16,7 +16,8 @@ There are a couple of objects we will have:
 
 - The prediction horizon. This is how far into the future the predicted control and trajectory go. Having a large horizon allows the machine to create a more precise prediction.
 
-![Here is an image of what I mean.](https://imgur.com/a/Sq1Tu51)
+[Here is an image of what I mean.](https://imgur.com/a/Sq1Tu51)
 
 https://www.youtube.com/watch?v=DFqOf5wbQtc This video goes over it pretty well.
 
+There is another video on the python implementation of MPC here: https://www.youtube.com/watch?v=Gh8R4PVg1Zc. They use the following library: http://gekko.readthedocs.io/en/latest/
