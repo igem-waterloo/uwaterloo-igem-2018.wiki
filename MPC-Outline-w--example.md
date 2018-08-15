@@ -28,7 +28,8 @@ Gekko (Predictive control library), numpy, and matplotlib
 
 Here is an example from the gekko docs:
 
-`from gekko import GEKKO
+```python
+from gekko import GEKKO
 import numpy as np
 import matplotlib.pyplot as plt  
 
@@ -76,4 +77,5 @@ plt.plot(m.time,v.value,'r--',label='CV Response')
 plt.ylabel('Output')
 plt.xlabel('Time')
 plt.legend(loc='best')
-plt.show()`
+plt.show()
+```
