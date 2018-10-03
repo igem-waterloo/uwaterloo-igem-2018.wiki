@@ -9,8 +9,8 @@ To determine what fixed period to use, certain boundaries must be kept in mind. 
 Thus, to vary the amount of light being delivered to the system to provide a continuous rate of gene expression, the duty cycle must be varied.  The duty cycle, in our case, is defined as the percentage ratio of time the light is on to time the light is off.<sup>1</sup>  For example, if the period is 100 seconds and the light is on for 75 seconds.  The duty cycle would be 75%.  Intuitively, a longer period indicates a greater amount of observed gene expression and vice versa.<sup>1</sup>  Thus, by adjusting the duty cycle, different levels of gene expression can be observed.
 
 #### Summary:
-•	Decided to use a fixed period in the range of 1-10 minutes to minimize variability of expression of the optogenetic system controlled with pulse-width modulation.
-•	Will adjust the duty cycle of PWM to affect levels of gene expression of the optogenetic system.
+* Decided to use a fixed period in the range of 1-10 minutes to minimize variability of expression of the optogenetic system controlled with pulse-width modulation.
+* Will adjust the duty cycle of PWM to affect levels of gene expression of the optogenetic system.
 
 #### References:
 **1.** Davidson, E. A., Basu, A. S., & Bayer, T. S. (2013). Programming     Microbes Using Pulse Width Modulation of Optical Signals. *Journal of Molecular Biology*, 425(22), 4161–4166. doi:10.1016/j.jmb.2013.07.036
